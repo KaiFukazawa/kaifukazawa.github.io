@@ -315,6 +315,18 @@ h3 {
   height: auto;
 }
 
+.project-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.project-video-link {
+  justify-self: start;
+  font-size: 0.85rem;
+}
+
 .project-body p {
   margin-bottom: 0;
   font-size: 1.12rem;
