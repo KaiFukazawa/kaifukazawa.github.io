@@ -170,22 +170,21 @@
       <section class="section" aria-labelledby="projects-title">
         <h2 id="projects-title">Current Projects</h2>
         <article class="project-entry">
-          <div class="project-media" aria-label="Imitation learning project demos">
-            <img class="project-sync-gif" src="assets/paired_0051_combined_sync.gif" alt="Paired imitation learning demos with synchronized trajectory trace">
+          <div class="project-media" aria-label="Bimanual ALOHA rollout">
+            <a href="assets/aloha_long_horizon_full_resolution.gif" aria-label="View the full-resolution ALOHA rollout and offline analysis">
+              <img class="project-sync-gif" src="assets/aloha_long_horizon_full_resolution.gif" alt="Bimanual ALOHA block stacking with a human intervention, policy handback, and offline rollout analysis" width="1280" height="650" loading="lazy">
+            </a>
           </div>
           <div class="project-body">
-            <h3>Mitigating Compounding Errors in Imitation Learning</h3>
-            <p class="authors"><strong>Kai Fukazawa</strong>, Iman Soltani</p>
+            <h3>Learning Reliable Long-Horizon Manipulation from Human and Robot Experience</h3>
+            <p class="authors"><strong>Kai Fukazawa</strong>, D. Amarsaikhan, Iman Soltani</p>
             <p>
-              We are developing an approach to reduce compounding errors in imitation learning. Our
-              approach leverages additional information from offline demonstrations to improve
-              policy performance without substantially complicating the learning pipeline.
-              Our preliminary experiments show consistent improvements of <strong>10–15%</strong> over
-              standard imitation learning baselines, including diffusion policies. This
-              information also provides additional signals for evaluating policy behavior beyond
-              task success, including indicators of distribution shift. We are also working
-              toward real-world bimanual manipulation with ALOHA and building an end-to-end
-              pipeline for teleoperation, data collection, policy training, and evaluation.
+              In long-horizon bimanual manipulation, where the robot handles one object can affect
+              how it does the next. Block stacking on ALOHA provides a setting to study this behavior
+              with π₀.₅, fine-tuned on teleoperated demonstrations. Human corrections during policy
+              rollouts provide data for further fine-tuning. To understand these rollouts, offline
+              analysis combines subtask estimates with vision-language descriptions of the scene to
+              trace what the operator corrects and how the policy continues after handback.
             </p>
           </div>
         </article>
@@ -197,11 +196,10 @@
             <h3>Georeferenced Thermal Imaging for Pavement and Bridge Deck Inspection</h3>
             <p class="authors"><em>Caltrans-sponsored research project</em></p>
             <p>
-              This project explores how vehicle-mounted thermal infrared imagery can support pavement
-              and bridge deck inspections. I developed a geospatial pipeline that synchronizes thermal
-              frames with GPS data and uses structure from motion (SfM) to produce thermal orthophotos
-              from field surveys. The resulting maps let us inspect thermal patterns across overlapping
-              frames in a common geographic reference.
+              A vehicle-mounted thermal infrared camera captures how pavement surface temperatures vary
+              along a survey route. The processing pipeline synchronizes thermal frames with GPS data
+              and uses structure from motion (SfM) to align overlapping images. The resulting
+              georeferenced thermal orthophotos support inspection of pavements and bridge decks.
             </p>
           </div>
         </article>
