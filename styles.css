@@ -296,6 +296,10 @@ h3 {
   padding: 10px 0;
 }
 
+.project-entry-thermal {
+  grid-template-columns: 248px minmax(0, 1fr);
+}
+
 .project-media {
   display: grid;
   gap: 10px;
@@ -532,6 +536,10 @@ h3 {
     width: min(100%, 280px);
     justify-self: center;
     transform: none;
+  }
+
+  .project-entry-thermal .project-media {
+    width: min(100%, 312px);
   }
 
   .section-intro {
